@@ -19,31 +19,19 @@ The app lets you create and manage task lists, add tasks with priorities & statu
 
 # 🏗 Tech Stack
 
-Backend
-
-Java 17
+Java 
 
 Spring Boot
 
 Spring Data JPA
 
-MySQL (or other JDBC-compatible DB)
-
-Maven
-
-Frontend
+PostgreSQL
 
 React (TypeScript)
 
-Vite
-
 Tailwind CSS
 
-Axios (for API calls)
-
-DevOps
-
-Docker & Docker Compose
+Docker 
 
 # 📂 Project Structure
 - **demo/** – Spring Boot backend  
